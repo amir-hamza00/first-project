@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Food Suggester</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🍽️ Restaurant Food Suggester</h2>
+
+    <label>Food Type:</label>
+    <select id="foodType">
+        <option value="veg">Veg</option>
+        <option value="nonveg">Non-Veg</option>
+    </select>
+
+    <label>Taste:</label>
+    <select id="taste">
+        <option value="spicy">Spicy</option>
+        <option value="normal">Normal</option>
+    </select>
+
+    <label>Meal Time:</label>
+    <select id="time">
+        <option value="breakfast">Breakfast</option>
+        <option value="lunch">Lunch</option>
+        <option value="dinner">Dinner</option>
+    </select>
+
+    <button onclick="suggestFood()">Suggest Food</button>
+
+    <div id="result"></div>
+</div>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
